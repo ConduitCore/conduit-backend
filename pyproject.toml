@@ -1,5 +1,5 @@
 [project]
-name = "conduit-demo"
+name = "conduit-backend"
 version = "0.1.0"
 description = "Conduit-Core demo: Moodle-py -> RAG-Engine -> Gemini"
 requires-python = ">=3.11"
