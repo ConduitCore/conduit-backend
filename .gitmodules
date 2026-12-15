@@ -1,0 +1,6 @@
+[submodule "libs/Moodle-py"]
+	path = libs/Moodle-py
+	url = https://github.com/unib14z3/Moodle-py.git
+[submodule "libs/RAG-Engine"]
+	path = libs/RAG-Engine
+	url = https://github.com/unib14z3/RAG-Engine.git
